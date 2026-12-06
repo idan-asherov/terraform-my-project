@@ -10,5 +10,14 @@ terraform {
       source  = "hashicorp/random"
       version = "~> 3.9"
     }
+    kubernetes = {
+      source  = "hashicorp/kubernetes"
+      version = "~> 2.0"
+    }
   }
+}
+
+provider "kubernetes" {
+  config_path    = "/home/idana/k3s.yaml"
+  config_context = "default"
 }
